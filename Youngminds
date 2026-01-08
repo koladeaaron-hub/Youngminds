@@ -1,0 +1,91 @@
+index.html
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YoungMinds Nigeria</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f7f9fc; color: #222; }
+    header { background: #0a7cff; color: #fff; padding: 20px; text-align: center; }
+    section { padding: 20px; max-width: 900px; margin: auto; }
+    .card { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 16px; box-shadow: 0 6px 16px rgba(0,0,0,0.08); }
+    h2 { margin-top: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    input, select, textarea, button { width: 100%; padding: 12px; margin-top: 8px; border-radius: 8px; border: 1px solid #ccc; }
+    button { background: #0a7cff; color: #fff; border: none; font-size: 16px; cursor: pointer; }
+    button:hover { opacity: 0.9; }
+    footer { text-align: center; padding: 16px; color: #666; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>YoungMinds Nigeria 🇳🇬</h1>
+    <p>Building focus, skills, and confidence for Nigerian teenagers</p>
+  </header>  <section>
+    <div class="card">
+      <h2>Our Mission</h2>
+      <p>YoungMinds Nigeria helps teenagers discover their talents, learn useful skills, and grow with discipline and purpose. This platform is safe, simple, and built for mobile phones.</p>
+    </div><div class="card">
+  <h2>What We Help With</h2>
+  <div class="grid">
+    <div>📘 Education & Study Tips</div>
+    <div>⚽ Sports & Talent Growth</div>
+    <div>💻 Tech & Digital Skills</div>
+    <div>🧠 Mindset & Discipline</div>
+    <div>🎵 Creative Skills</div>
+    <div>📈 Business & Life Skills</div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Join & Build Your Mind</h2>
+  <p><strong>Membership:</strong> ₦100 per year (to support learning resources and mentorship).</p>
+  <form onsubmit="handleSubmit(event)">
+    <label>Full Name</label>
+    <input type="text" required />
+
+    <label>Age</label>
+    <input type="number" min="10" max="19" required />
+
+    <label>Email or Phone</label>
+    <input type="text" required />
+
+    <label>Area of Interest</label>
+    <select required>
+      <option value="">Select one</option>
+      <option>Education</option>
+      <option>Football / Sports</option>
+      <option>Technology</option>
+      <option>Music / Arts</option>
+      <option>Business</option>
+      <option>Personal Growth</option>
+    </select>
+
+    <label>What do you want to improve?</label>
+    <textarea rows="4" required></textarea>
+
+    <button type="submit">Register</button>
+  </form>
+  <p id="msg" style="margin-top:10px;color:green;"></p>
+</div>
+
+<div class="card">
+  <h2>Admin & Mentors</h2>
+  <p>This section is for approved mentors and admins to guide teenagers, review entries, and share learning materials.</p>
+  <ul>
+    <li>✔ View registered members</li>
+    <li>✔ Post guidance & opportunities</li>
+    <li>✔ Monitor growth and discipline</li>
+  </ul>
+</div>
+
+  </section>  <footer>
+    <p>© 2026 YoungMinds Nigeria • Built to inspire the next generation</p>
+  </footer>  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      document.getElementById('msg').innerText = 'Thank you! Your response has been received.';
+      e.target.reset();
+    }
+  </script></body>
+</html>
